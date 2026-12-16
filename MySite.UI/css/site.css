@@ -1,0 +1,211 @@
+:root {
+    --navy-950: #08152B;
+    --navy-900: #0B1D39;
+    --navy-800: #132F5B;
+    --navy-700: #1B427D;
+    --blue-600: #1E40AF;
+    --blue-500: #2563EB;
+    --blue-100: #E8F0FE;
+    --surface-bg: #F3F6FA;
+    --card-bg: #FFFFFF;
+    --card-border: #DCE4EE;
+    --text-main: #0F1E36;
+    --text-muted: #52637A;
+}
+
+body {
+    background-color: var(--surface-bg);
+    color: var(--text-main);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.site-navbar {
+    background-color: var(--navy-900);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.site-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #FFFFFF;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    padding: 0.45rem 0.85rem;
+    border-radius: 6px;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 100%);
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-subtitle {
+    color: #93C5FD;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.hero-desc {
+    color: #CBD5E1;
+    max-width: 640px;
+}
+
+.hero-avatar {
+    width: 170px;
+    height: 170px;
+    border-radius: 18px;
+    border: 2px solid rgba(147, 197, 253, 0.35);
+    background-color: var(--navy-950);
+    object-fit: cover;
+}
+
+/* Buttons (Sade, net koyu mavi - neon yok) */
+.btn-navy {
+    background-color: var(--navy-900);
+    border-color: var(--navy-900);
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.btn-navy:hover,
+.btn-navy:focus {
+    background-color: var(--navy-700);
+    border-color: var(--navy-700);
+    color: #FFFFFF;
+}
+
+.btn-outline-navy {
+    background-color: transparent;
+    border: 1px solid var(--navy-800);
+    color: var(--navy-900);
+    font-weight: 500;
+}
+
+.btn-outline-navy:hover,
+.btn-outline-navy:focus {
+    background-color: var(--navy-900);
+    border-color: var(--navy-900);
+    color: #FFFFFF;
+}
+
+/* Cards & Surfaces */
+.site-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(11, 29, 57, 0.04);
+}
+
+.project-card {
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(11, 29, 57, 0.08);
+    border-color: #B4C5DA;
+}
+
+.project-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background-color: var(--navy-900);
+    border-bottom: 1px solid var(--card-border);
+    display: block;
+}
+
+/* Badges & Tags */
+.badge-navy-soft {
+    background-color: var(--blue-100);
+    color: var(--navy-800);
+    font-weight: 600;
+    font-size: 0.75rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 6px;
+}
+
+.tech-tag {
+    display: inline-block;
+    background-color: #EEF2F7;
+    color: #334155;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.2rem 0.55rem;
+    border-radius: 5px;
+    margin: 0.15rem 0.2rem 0.15rem 0;
+}
+
+/* Section Headers */
+.section-heading {
+    font-weight: 700;
+    color: var(--navy-900);
+    letter-spacing: -0.01em;
+}
+
+/* Progress Bars */
+.progress-navy {
+    background-color: #E2E8F0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progress-navy .progress-bar {
+    background-color: var(--navy-800);
+}
+
+/* Contact Info Panel */
+.contact-navy-panel {
+    background-color: var(--navy-900);
+    color: #FFFFFF;
+    border-radius: 10px;
+}
+
+.contact-navy-panel .text-label {
+    color: #93C5FD;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    display: block;
+}
+
+/* Form Controls */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--navy-700);
+    box-shadow: 0 0 0 0.2rem rgba(19, 47, 91, 0.15);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--navy-950);
+    color: #CBD5E1;
+    padding: 1.25rem 0;
+    margin-top: 3rem;
+}

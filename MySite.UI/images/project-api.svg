@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#0B1D39"/>
+  <rect x="66" y="52" width="468" height="236" rx="10" fill="#102A4E" stroke="#284B7E" stroke-width="1.5"/>
+  <text x="102" y="112" font-family="Consolas, monospace" font-size="20" fill="#93C5FD">GET  /api/products</text>
+  <text x="102" y="152" font-family="Consolas, monospace" font-size="20" fill="#60A5FA">POST /api/orders</text>
+  <text x="102" y="192" font-family="Consolas, monospace" font-size="20" fill="#CBD5E1">PUT  /api/stock/42</text>
+  <text x="102" y="238" font-family="Consolas, monospace" font-size="15" fill="#94A3B8">200 OK · JSON · MSSQL</text>
+</svg>

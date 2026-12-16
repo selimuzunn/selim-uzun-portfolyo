@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#0B1D39"/>
+  <rect x="44" y="38" width="512" height="264" rx="10" fill="#102A4E" stroke="#284B7E" stroke-width="1.5"/>
+  <rect x="44" y="38" width="512" height="44" rx="10" fill="#0E2444"/>
+  <text x="70" y="66" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">SUYUM GÜVENDE</text>
+  <text x="415" y="65" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#93C5FD">Su Kaçağı Takibi</text>
+
+  <!-- Water droplet emblem -->
+  <circle cx="140" cy="175" r="54" fill="#0B1D39" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M140 136 C140 136, 166 168, 166 184 C166 199, 154 210, 140 210 C126 210, 114 199, 114 184 C114 168, 140 136, 140 136 Z" fill="#2563EB" stroke="#93C5FD" stroke-width="2"/>
+
+  <!-- Flow monitoring lines -->
+  <rect x="230" y="110" width="290" height="82" rx="8" fill="#0B1D39" stroke="#1E3A5F"/>
+  <polyline points="248,166 286,158 320,162 356,140 392,152 430,146 472,138 502,142" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="248" y="132" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#93C5FD">Hat Akış Grafiği (L/dk)</text>
+
+  <rect x="230" y="208" width="138" height="48" rx="6" fill="#0B1D39" stroke="#1E3A5F"/>
+  <text x="246" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#94A3B8">Bölge Durumu</text>
+  <text x="246" y="246" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#93C5FD">Normal Akış</text>
+
+  <rect x="382" y="208" width="138" height="48" rx="6" fill="#0B1D39" stroke="#1E3A5F"/>
+  <text x="398" y="229" font-family="Segoe UI, system-ui, sans-serif" font-size="11" fill="#94A3B8">Aktif Sensör</text>
+  <text x="398" y="246" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">24 Hat İzleniyor</text>
+</svg>

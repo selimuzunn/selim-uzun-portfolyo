@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+  <rect width="600" height="340" fill="#0B1D39"/>
+  <rect x="44" y="38" width="512" height="264" rx="10" fill="#102A4E" stroke="#284B7E" stroke-width="1.5"/>
+  <rect x="44" y="38" width="512" height="44" rx="10" fill="#0E2444"/>
+  <text x="70" y="66" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">ALUMISTOK</text>
+  <text x="410" y="65" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#93C5FD">Atık Dönüştürme</text>
+
+  <!-- Recycling cycle emblem -->
+  <circle cx="140" cy="175" r="54" fill="#0B1D39" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M140 138 L166 184 L114 184 Z" fill="none" stroke="#93C5FD" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="140" cy="168" r="10" fill="#1D4ED8"/>
+
+  <!-- Stock & recovery metrics -->
+  <rect x="230" y="112" width="290" height="38" rx="6" fill="#0B1D39" stroke="#1E3A5F"/>
+  <text x="248" y="136" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#CBD5E1">Ayrıştırılan Alüminyum</text>
+  <rect x="424" y="125" width="76" height="10" rx="5" fill="#1E3A5F"/>
+  <rect x="424" y="125" width="62" height="10" rx="5" fill="#3B82F6"/>
+
+  <rect x="230" y="164" width="290" height="38" rx="6" fill="#0B1D39" stroke="#1E3A5F"/>
+  <text x="248" y="188" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#CBD5E1">Geri Kazanım Oranı</text>
+  <rect x="424" y="177" width="76" height="10" rx="5" fill="#1E3A5F"/>
+  <rect x="424" y="177" width="68" height="10" rx="5" fill="#60A5FA"/>
+
+  <rect x="230" y="216" width="290" height="38" rx="6" fill="#0B1D39" stroke="#1E3A5F"/>
+  <text x="248" y="240" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#CBD5E1">Aktif Depo Stoğu</text>
+  <rect x="424" y="229" width="76" height="10" rx="5" fill="#1E3A5F"/>
+  <rect x="424" y="229" width="52" height="10" rx="5" fill="#93C5FD"/>
+</svg>
