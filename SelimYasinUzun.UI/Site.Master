@@ -1,0 +1,84 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="SelimYasinUzun.UI.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="tr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> — Selim Yasin Uzun | Yazılım Geliştirici</title>
+    <link rel="icon" href="<%= ResolveUrl("~/favicon.ico") %>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="<%= ResolveUrl("~/lib/bootstrap/dist/css/bootstrap.min.css") %>" />
+    <link rel="stylesheet" href="<%= ResolveUrl("~/css/site.css") %>" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server" class="d-flex flex-column min-vh-100">
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="<%= ResolveUrl("~/Default.aspx") %>">
+                    <span class="brand-mark">SY</span>
+                    <span>selimyasinuzun.com</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto gap-1">
+                        <li class="nav-item">
+                            <a class="nav-link <%= IsActive("Default.aspx") %>" href="<%= ResolveUrl("~/Default.aspx") %>">Ana Sayfa</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link <%= IsActive("About.aspx") %>" href="<%= ResolveUrl("~/About.aspx") %>">Hakkımda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link <%= IsActive("Projects.aspx") %>" href="<%= ResolveUrl("~/Projects.aspx") %>">Projeler</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link <%= IsActive("Skills.aspx") %>" href="<%= ResolveUrl("~/Skills.aspx") %>">Yetenekler</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link <%= IsActive("Contact.aspx") %>" href="<%= ResolveUrl("~/Contact.aspx") %>">İletişim</a>
+                        </li>
+                    </ul>
+                    <a class="btn btn-nav-admin" href="<%= ResolveUrl("~/Admin/Default.aspx") %>">Yönetim Paneli</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container py-4 py-md-5 flex-grow-1">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+
+        <footer class="site-footer small">
+            <div class="container">
+                <div class="row align-items-center g-3">
+                    <div class="col-md-5">
+                        <div class="d-flex align-items-center gap-2 mb-1">
+                            <span class="brand-mark" style="width: 26px; height: 26px; font-size: 0.72rem; border-radius: 7px;">SY</span>
+                            <strong class="text-white">selimyasinuzun.com</strong>
+                        </div>
+                        <div class="text-secondary">&copy; <%= DateTime.Now.Year %> Selim Yasin Uzun · 5 Katmanlı Dinamik Portfolyo &amp; CMS</div>
+                    </div>
+                    <div class="col-md-4 text-md-center">
+                        <div class="d-flex justify-content-md-center gap-3">
+                            <a href="<%= ResolveUrl("~/Projects.aspx") %>">Projeler</a>
+                            <a href="<%= ResolveUrl("~/Skills.aspx") %>">Yetenekler</a>
+                            <a href="<%= ResolveUrl("~/About.aspx") %>">Hakkımda</a>
+                            <a href="<%= ResolveUrl("~/Contact.aspx") %>">İletişim</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-md-end font-mono-tech" style="font-size: 0.76rem; color: #64748B;">
+                        ASP.NET Web Forms · EF6 · MSSQL
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </form>
+
+    <script src="<%= ResolveUrl("~/lib/jquery/dist/jquery.min.js") %>"></script>
+    <script src="<%= ResolveUrl("~/lib/bootstrap/dist/js/bootstrap.bundle.min.js") %>"></script>
+    <asp:ContentPlaceHolder ID="ScriptsContent" runat="server" />
+</body>
+</html>

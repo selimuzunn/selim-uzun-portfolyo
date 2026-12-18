@@ -1,10 +1,10 @@
 -- =============================================================
 -- Selim Yasin Uzun Portfolyo Sitesi - MSSQL Veritabanı Sorguları
--- Veritabanı Adı: SelimYasinUzunPortfolioDb
+-- Veritabanı Adı: SelimYasinUzunDb
 -- =============================================================
 
 -- 1. Veritabanını seç
-USE SelimYasinUzunPortfolioDb;
+USE SelimYasinUzunDb;
 GO
 
 -- 2. Tüm tabloları ve kayıt sayılarını kontrol et
