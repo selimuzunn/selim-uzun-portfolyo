@@ -96,7 +96,7 @@ namespace SelimYasinUzun.DataProvider.Concrete
                     {
                         Title = "Kişisel Portfolyo ve Yönetim Paneli (CMS)",
                         Description = "Clean Architecture ve 5 katmanlı mimari (Entity, DTO, Core, DataProvider, UI) kullanılarak geliştirilen, MSSQL veritabanlı dinamik portfolyo ve admin paneli projesi. Generic Repository deseni ve FluentValidation doğrulaması içerir.",
-                        ImageUrl = "/images/project-portfolio.svg",
+                        ImageUrl = "/images/project-portfolio.png",
                         GithubUrl = "https://github.com/selimuzunn/selim-uzun-portfolyo",
                         Technologies = "ASP.NET Web Forms (ASPX), C#, MSSQL, Entity Framework 6, FluentValidation",
                         CategoryId = webCat.Id
@@ -105,7 +105,7 @@ namespace SelimYasinUzun.DataProvider.Concrete
                     {
                         Title = "MathLab – İnteraktif Matematik Laboratuvarı",
                         Description = "Matematikteki konuları eğlenceli oyunlara dönüştürmek ve soyut kavramları somutlaştırıp akılda kalıcı hale getirmek amacıyla geliştirilmiş interaktif web öğrenme platformu.",
-                        ImageUrl = "/images/project-mobile.svg",
+                        ImageUrl = "/images/project-mathlab.png",
                         GithubUrl = "https://github.com/selimuzunn/mathlab-matematik-labaratuvar-",
                         Technologies = "HTML5, CSS3, JavaScript, İnteraktif Oyun Mekanikleri",
                         CategoryId = webCat.Id
@@ -126,9 +126,9 @@ namespace SelimYasinUzun.DataProvider.Concrete
                 {
                     Title = "Alumistok – Alüminyum Atık Dönüştürme Projesi",
                     Description = "Endüstriyel ve evsel alüminyum atıkların toplanması, ayrıştırılması, geri dönüşüm süreçlerinin izlenmesi ve hammadde/raf kataloğu stok takibinin yapılmasını sağlayan sürdürülebilir dönüşüm yönetim sistemi.",
-                    ImageUrl = "/images/project-alumistok.svg",
+                    ImageUrl = "/images/project-alumistok.png",
                     GithubUrl = "https://github.com/MCBU-MTBMYO-GP2-26-27/gp2-26-GRS1014",
-                    Technologies = "C#, ASP.NET Core MVC, MSSQL, Entity Framework Core, Raporlama",
+                    Technologies = "C#, WinForms, MSSQL, Raporlama & Grafik",
                     CategoryId = automationCategoryId
                 });
             }
@@ -138,10 +138,10 @@ namespace SelimYasinUzun.DataProvider.Concrete
                 _context.Projects.Add(new Project
                 {
                     Title = "Suyum Güvende – Su Kaçağı Takip Sitesi",
-                    Description = "Bina ve tesisat hatlarındaki olağan dışı su tüketimini ve olası su kaçaklarını anlık olarak izleyen, bölge bazlı uyarı ve müdahale geçmişi sunan web takip platformu.",
-                    ImageUrl = "/images/project-suyumguvende.svg",
+                    Description = "Manisa'nın su kaynaklarını, kayıp ve kaçaklarını haritada izleyen; hane tüketimini analiz eden, yağmur suyu hasadı ve tasarruf senaryoları sunan akıllı su yönetim platformu.",
+                    ImageUrl = "/images/project-suyumguvende.png",
                     GithubUrl = "https://github.com/emir-celik/suyum-guvende",
-                    Technologies = "JavaScript, HTML5, CSS3, Bootstrap 5, Sensör Takip Modülü",
+                    Technologies = "PHP, JavaScript, Tailwind CSS, Leaflet Harita, Chart.js",
                     CategoryId = webCategoryId
                 });
             }
@@ -152,20 +152,20 @@ namespace SelimYasinUzun.DataProvider.Concrete
                 {
                     Title = "MathLab – İnteraktif Matematik Laboratuvarı",
                     Description = "Matematikteki konuları eğlenceli oyunlara dönüştürmek ve soyut kavramları somutlaştırıp akılda kalıcı hale getirmek amacıyla geliştirilmiş interaktif web öğrenme platformu.",
-                    ImageUrl = "/images/project-mobile.svg",
+                    ImageUrl = "/images/project-mathlab.png",
                     GithubUrl = "https://github.com/selimuzunn/mathlab-matematik-labaratuvar-",
                     Technologies = "HTML5, CSS3, JavaScript, İnteraktif Oyun Mekanikleri",
                     CategoryId = webCategoryId
                 });
             }
 
-            // Mevcut kayıtlardaki eski/örnek GitHub linklerini gerçek repolarla senkronize et
+            // Mevcut kayıtlardaki eski/örnek GitHub linklerini ve gerçek ekran görüntülerini senkronize et
             foreach (var p in _context.Projects.ToList())
             {
-                if (p.Title.Contains("Portfolyo")) p.GithubUrl = "https://github.com/selimuzunn/selim-uzun-portfolyo";
-                else if (p.Title.Contains("Alumistok")) p.GithubUrl = "https://github.com/MCBU-MTBMYO-GP2-26-27/gp2-26-GRS1014";
-                else if (p.Title.Contains("Suyum Güvende")) p.GithubUrl = "https://github.com/emir-celik/suyum-guvende";
-                else if (p.Title.Contains("MathLab")) p.GithubUrl = "https://github.com/selimuzunn/mathlab-matematik-labaratuvar-";
+                if (p.Title.Contains("Portfolyo")) { p.GithubUrl = "https://github.com/selimuzunn/selim-uzun-portfolyo"; p.ImageUrl = "/images/project-portfolio.png"; }
+                else if (p.Title.Contains("Alumistok")) { p.GithubUrl = "https://github.com/MCBU-MTBMYO-GP2-26-27/gp2-26-GRS1014"; p.ImageUrl = "/images/project-alumistok.png"; }
+                else if (p.Title.Contains("Suyum Güvende")) { p.GithubUrl = "https://github.com/emir-celik/suyum-guvende"; p.ImageUrl = "/images/project-suyumguvende.png"; }
+                else if (p.Title.Contains("MathLab")) { p.GithubUrl = "https://github.com/selimuzunn/mathlab-matematik-labaratuvar-"; p.ImageUrl = "/images/project-mathlab.png"; }
             }
 
             _context.SaveChanges();
@@ -191,14 +191,22 @@ namespace SelimYasinUzun.DataProvider.Concrete
 
         private void SeedExperiences()
         {
+            // Yanlış staj kaydı (TeknoYazılım A.Ş.) mevcut veritabanında varsa temizle
+            var wrongExp = _context.Experiences.Where(e => e.Company.Contains("TeknoYazılım")).ToList();
+            if (wrongExp.Any())
+            {
+                _context.Experiences.RemoveRange(wrongExp);
+                _context.SaveChanges();
+            }
+
             if (_context.Experiences.Any()) return;
 
             _context.Experiences.AddRange(new[]
-                {
+            {
                 new Experience
                 {
                     Company = "Manisa Celal Bayar Üniversitesi",
-                    Position = "Bilgisayar Programcılığı / Yazılım Mühendisliği",
+                    Position = "Bilgisayar Programcılığı",
                     Description = "Nesne Tabanlı Programlama, Veri Tabanı Yönetim Sistemleri (MSSQL), Web Programlama ve Yazılım Mimarileri dersleri kapsamında uygulamalı projeler geliştirildi.",
                     StartDate = "Eylül 2024",
                     EndDate = "Devam Ediyor",
@@ -206,18 +214,9 @@ namespace SelimYasinUzun.DataProvider.Concrete
                 },
                 new Experience
                 {
-                    Company = "TeknoYazılım A.Ş.",
-                    Position = "Yazılım Geliştirme Stajyeri (.NET)",
-                    Description = "ASP.NET Core MVC ve Entity Framework Core tabanlı iç yönetim panellerinde CRUD modülleri, DTO yapıları ve MSSQL raporlama sorguları üzerinde çalışıldı.",
-                    StartDate = "Haziran 2026",
-                    EndDate = "Eylül 2026",
-                    IsEducation = false
-                },
-                new Experience
-                {
                     Company = "Serbest Çalışma (Freelance)",
                     Position = "Web & Otomasyon Geliştirici",
-                    Description = "Yerel işletmeler için kurumsal tanıtım siteleri, iletişim formları ve masaüstü stok takip çözümleri geliştirildi.",
+                    Description = "Yerel işletmeler ve bireysel projeler için kurumsal tanıtım siteleri, dinamik web uygulamaları ve masaüstü stok takip çözümleri geliştirildi.",
                     StartDate = "Ocak 2026",
                     EndDate = "Devam Ediyor",
                     IsEducation = false

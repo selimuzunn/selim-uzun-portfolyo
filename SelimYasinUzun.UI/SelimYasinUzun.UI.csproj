@@ -88,11 +88,15 @@
     <Content Include="css\site.css" />
     <Content Include="js\site.js" />
     <Content Include="images\project-alumistok.svg" />
+    <Content Include="images\project-alumistok.png" />
     <Content Include="images\project-api.svg" />
     <Content Include="images\project-library.svg" />
+    <Content Include="images\project-mathlab.png" />
     <Content Include="images\project-mobile.svg" />
     <Content Include="images\project-portfolio.svg" />
+    <Content Include="images\project-portfolio.png" />
     <Content Include="images\project-suyumguvende.svg" />
+    <Content Include="images\project-suyumguvende.png" />
     <Content Include="images\selim-avatar.jpg" />
     <Content Include="images\selim-avatar.svg" />
     <Content Include="lib\bootstrap\dist\css\bootstrap.min.css" />
