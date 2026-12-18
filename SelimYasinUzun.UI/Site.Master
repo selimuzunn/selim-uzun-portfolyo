@@ -24,7 +24,7 @@
         <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
             <div class="container">
                 <a class="navbar-brand" href="<%= ResolveUrl("~/Default.aspx") %>">
-                    <span class="brand-mark">SY</span>
+                    <span class="brand-mark">SYU</span>
                     <span>selimyasinuzun.com</span>
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menü">
@@ -62,7 +62,7 @@
                 <div class="row align-items-center g-3">
                     <div class="col-md-5">
                         <div class="d-flex align-items-center gap-2 mb-1">
-                            <span class="brand-mark" style="width: 26px; height: 26px; font-size: 0.72rem; border-radius: 7px;">SY</span>
+                            <span class="brand-mark" style="min-width: 32px; height: 26px; font-size: 0.68rem; border-radius: 7px;">SYU</span>
                             <strong class="text-white">selimyasinuzun.com</strong>
                         </div>
                         <div class="text-secondary">&copy; <%= DateTime.Now.Year %> Selim Yasin Uzun · 5 Katmanlı Dinamik Portfolyo &amp; CMS</div>

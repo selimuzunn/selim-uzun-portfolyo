@@ -20,6 +20,11 @@
     --shadow-lg: 0 22px 48px -16px rgba(10, 22, 40, 0.22);
 }
 
+html {
+    overflow-y: scroll;
+    overflow-x: clip;
+}
+
 body {
     background: linear-gradient(155deg, #E8F0FC 0%, #F0F5FD 48%, #E3EEFA 100%);
     color: var(--text-main);
@@ -29,7 +34,6 @@ body {
     flex-direction: column;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
 }
 
 /* Interactive & Animated Ambient Background */
@@ -130,14 +134,15 @@ main {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 34px;
+    min-width: 40px;
     height: 34px;
+    padding: 0 7px;
     border-radius: 10px;
     background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-sky) 100%);
     color: #FFFFFF;
     font-weight: 800;
-    font-size: 0.85rem;
-    letter-spacing: -0.02em;
+    font-size: 0.78rem;
+    letter-spacing: 0.02em;
     box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
 }
 
